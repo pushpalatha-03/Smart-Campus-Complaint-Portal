@@ -1,0 +1,96 @@
+/* Custom Styling for Smart Campus Portal */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Priority Badges */
+.badge-critical {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+.badge-high {
+    background-color: #ffedd5;
+    color: #9a3412;
+    border: 1px solid #fed7aa;
+}
+.badge-medium {
+    background-color: #fef9c3;
+    color: #854d0e;
+    border: 1px solid #fef08a;
+}
+.badge-low {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+}
+
+/* Status Badges */
+.badge-submitted {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+.badge-assigned {
+    background-color: #f3e8ff;
+    color: #7e22ce;
+}
+.badge-inprogress {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+.badge-resolved {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+.badge-rejected {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.badge-closed {
+    background-color: #f1f5f9;
+    color: #64748b;
+}
+
+/* Timeline vertical line */
+.timeline-line::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    bottom: 8px;
+    left: 15px;
+    width: 2px;
+    background: #e2e8f0;
+}
+
+/* Toast notifications */
+.toast-slide-in {
+    animation: slideIn 0.3s ease-out forwards;
+}
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
